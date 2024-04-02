@@ -1,1 +1,1 @@
-Please click the first link to the side.
+Please click the link named `Welcome to the zukiPy wiki!` on the "contents bar" to the right.
