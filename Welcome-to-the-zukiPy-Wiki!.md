@@ -1,5 +1,3 @@
-# zukiPy Documentation
-
 The `zukiPy` module is a Python module designed to interact with the ZukiJourney API, for chat and image interactions using various AI models. (Includes Free GPT-4, Claude, Mistral, and more ...)
 To use this modules, as well as gain access to the API, please visit 
 https://discord.gg/zukijourney 
